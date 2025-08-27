@@ -1,0 +1,7 @@
+2025-08-28 01:03:41,914 - INFO - Creating backup: localbackup\backup_2025-08-28_01-03-41.zip
+2025-08-28 01:03:46,294 - INFO - Uploaded localbackup\backup_2025-08-28_01-03-41.zip to Google Drive
+2025-08-28 01:03:47,223 - INFO - Notification sent
+2025-08-28 01:11:35,674 - INFO - Creating backup: localbackup\backup_2025-08-28_01-11-35.zip
+2025-08-28 01:11:40,801 - INFO - Uploaded localbackup\backup_2025-08-28_01-11-35.zip to Google Drive
+2025-08-28 01:11:40,801 - INFO - Deleting old backup: localbackup\backup_2025-08-28_01-03-41.zip
+2025-08-28 01:11:41,728 - INFO - Notification sent
